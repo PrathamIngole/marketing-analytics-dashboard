@@ -10,6 +10,16 @@
 
 ---
 
+## 📸 Dashboard Preview
+
+![Dashboard Overview](assets\dashboard_overview.png.png)
+
+![ROI vs Acquisition Cost](assets/roi_tradeoff_scatter.png)
+
+![ROI Prediction UI](assets/roi_prediction_ui.png)
+
+---
+
 ## 🚀 Project Overview
 
 This project is a **production-style marketing analytics dashboard** that combines **data analysis, visualization, and machine learning** into a single interactive application.
