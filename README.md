@@ -12,7 +12,7 @@
 
 ## 📸 Dashboard Preview
 
-![Dashboard Overview](assets\dashboard_overview.png.png)
+![Dashboard Overview](assets/dashboard_overview.png)
 
 ![ROI vs Acquisition Cost](assets/roi_tradeoff_scatter.png)
 
