@@ -4,7 +4,7 @@
 
 **An end-to-end marketing analytics & machine learning project built with Python, Streamlit, and Scikit-learn**
 
-[🔗 Live Demo](https://streamlit.io) · [📁 Dataset](https://www.kaggle.com/) · [📄 Project Report](#)
+[🔗 Live Demo](https://marketing-analytics-dashboard-first.streamlit.app/) · [📁 Dataset](https://www.kaggle.com/) · [📄 Project Report](#)
 
 </div>
 
